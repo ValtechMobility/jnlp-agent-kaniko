@@ -1,4 +1,4 @@
-FROM gcr.io/kaniko-project/executor:debug as kaniko
+FROM ghcr.io/osscontainertools/kaniko:debug as kaniko
 
 FROM jenkins/inbound-agent:alpine-jdk21 as jnlp
 
